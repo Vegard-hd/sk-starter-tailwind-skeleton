@@ -4,10 +4,10 @@
 	import '@fontsource/sora/600.css';
 	import '@fontsource/sora/700.css';
 	import './layout.css';
-	import favicon from '$lib/assets/favicon.svg';
-	import Appbar from '$lib/components/Appbar.svelte';
-	import { getSettingsEnabled, setSettingsEnabled } from '$lib/state.svelte';
-	import LightModeSwitch from '$lib/components/LightModeSwitch.svelte';
+	import favicon from '#lib/assets/favicon.svg';
+	import Appbar from '#lib/components/Appbar.svelte';
+	import { getSettingsEnabled, setSettingsEnabled } from '#lib/state.svelte.ts';
+	import LightModeSwitch from '#lib/components/LightModeSwitch.svelte';
 	let { children } = $props();
 	$effect(() => {
 		const store = localStorage.getItem('settingsEnabled');

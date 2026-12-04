@@ -1,7 +1,7 @@
 <script lang="ts">
-	import LightModeSwitch from '$lib/components/LightModeSwitch.svelte';
-	import SettingsSwitch from '$lib/components/SettingsSwitch.svelte';
-	import { getSettingsEnabled } from '$lib/state.svelte';
+	import LightModeSwitch from '#lib/components/LightModeSwitch.svelte';
+	import SettingsSwitch from '#lib/components/SettingsSwitch.svelte';
+	import { getSettingsEnabled } from '#lib/state.svelte.ts';
 </script>
 
 <svelte:head>

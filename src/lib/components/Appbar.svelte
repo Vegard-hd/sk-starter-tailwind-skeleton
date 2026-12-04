@@ -1,11 +1,5 @@
 <script lang="ts">
-	import {
-		ArrowLeftRightIcon,
-		BookIcon,
-		HouseIcon,
-		SettingsIcon,
-		Origami
-	} from '@lucide/svelte';
+	import { ArrowLeftRightIcon, BookIcon, HouseIcon, SettingsIcon, Origami } from '@lucide/svelte';
 	import { Navigation } from '@skeletonlabs/skeleton-svelte';
 	import type { Snippet } from 'svelte';
 	import { fade } from 'svelte/transition';

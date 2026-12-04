@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { getSettingsEnabled } from '$lib/state.svelte';
+	import { getSettingsEnabled } from '#lib/state.svelte.ts';
 	import { Switch } from '@skeletonlabs/skeleton-svelte';
 
 	let checked = $state(false);

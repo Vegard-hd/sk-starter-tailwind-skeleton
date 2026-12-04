@@ -68,7 +68,9 @@
 		</ul>
 		<div class="mt-6 text-sm">
 			<p>
-				Visit the <a href={resolve('/settings')} class="anchor">settings</a> page to toggle dark mode.
+				Visit the
+				<a href={resolve('settings')} class="anchor">settings</a>
+				page to toggle dark mode.
 			</p>
 		</div>
 	</div>
